@@ -1,0 +1,29 @@
+
+      STUDENT REPORT
+      ==============================================
+      
+      Student Name: subi
+      Email: subi@gmail.com
+      Department: ECE
+      
+      ATTENDANCE
+      ==============================================
+      Total Classes: 0
+      Present: 0
+      Absent: 0
+      Percentage: 0%
+      
+      MARKS
+      ==============================================
+      
+      
+      ACHIEVEMENTS
+      ==============================================
+      Total Achievements: 1
+      
+      - hackathon (10/02/2026)
+        nice 
+      
+      
+      Report Generated: 25/02/2026, 11:29:55
+    

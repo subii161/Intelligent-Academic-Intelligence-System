@@ -1,0 +1,55 @@
+Student Report: Arun Kumar
+Roll: 2022ECE001
+Dept: ECE
+
+Semester Results:
+
+Semester 1 (SGPA: 8.17, CGPA: 8.17)
+  Mathematics I: 75/100 (A)
+  Physics: 72/100 (A)
+  Chemistry: 60/100 (B+)
+  English: 87/100 (A+)
+  Programming in C: 78/100 (A)
+  Engineering Graphics: 84/100 (A+)
+
+Semester 2 (SGPA: 7.5, CGPA: 7.83)
+  Mathematics II: 64/100 (B+)
+  Data Structures: 79/100 (A)
+  Digital Electronics: 64/100 (B+)
+  Environmental Science: 68/100 (B+)
+  OOP with Java: 73/100 (A)
+  Electrical Engineering: 72/100 (A)
+
+Semester 3 (SGPA: 8.17, CGPA: 7.94)
+  Mathematics III: 63/100 (B+)
+  DBMS: 93/100 (O)
+  Computer Networks: 96/100 (O)
+  Operating Systems: 76/100 (A)
+  Software Engineering: 54/100 (B)
+  Discrete Mathematics: 72/100 (A)
+
+Semester 4 (SGPA: 8, CGPA: 7.96)
+  Design & Analysis of Algorithms: 77/100 (A)
+  Microprocessors: 66/100 (B+)
+  Theory of Computation: 75/100 (A)
+  Computer Architecture: 89/100 (A+)
+  Statistics: 68/100 (B+)
+  Web Technologies: 81/100 (A+)
+
+Semester 5 (SGPA: 8.17, CGPA: 8)
+  Machine Learning: 84/100 (A+)
+  Compiler Design: 75/100 (A)
+  Cloud Computing: 87/100 (A+)
+  Information Security: 60/100 (B+)
+  Elective I: 75/100 (A)
+  Mini Project: 77/100 (A)
+
+Semester 6 (SGPA: 8.17, CGPA: 8.03)
+  Artificial Intelligence: 65/100 (B+)
+  Big Data Analytics: 98/100 (O)
+  IoT: 85/100 (A+)
+  Elective II: 93/100 (O)
+  Elective III: 55/100 (B)
+  Major Project I: 69/100 (B+)
+
+Attendance: 89.7%
